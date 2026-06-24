@@ -1,0 +1,6 @@
+{
+  "name": "SIPEDAS Admin Sekretariat",
+  "description": "Sistem Informasi Persuratan dan Dokumen Administrasi Sekretariat PTPN IV Regional 1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
